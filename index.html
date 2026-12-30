@@ -12,7 +12,11 @@ a{color:#38bdf8;text-decoration:none}.btn{display:inline-block;background:#0284c
 .timeline{border-left:2px solid rgba(56,189,248,.5);padding-left:22px}.timeline div{margin:18px 0;position:relative}
 .timeline div:before{content:"";width:12px;height:12px;background:#38bdf8;border-radius:50%;position:absolute;left:-29px;top:5px;box-shadow:0 0 14px #38bdf8}
 .tag{font-size:12px;opacity:.8;border:1px solid #334155;padding:3px 8px;border-radius:999px;margin-right:5px}
-#particles{position:fixed;inset:0;z-index:-1}.wrap{position:relative}</style></head><body><div id="particles"></div><nav style="position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);background:rgba(9,13,22,.75);padding:14px 20px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav><div class="wrap" id="about">
+#particles{position:fixed;inset:0;z-index:-1}.wrap{position:relative}body.light{background:radial-gradient(circle at top,#e0f2fe,#f8fafc);color:#0f172a}
+body.light .glass{background:rgba(255,255,255,.65);border-color:rgba(2,132,199,.35)}
+body.light nav{background:rgba(255,255,255,.8)!important}
+body.light h1{background:linear-gradient(90deg,#0f172a,#0284c7);-webkit-background-clip:text}
+</style></head><body><div id="particles"></div><nav style="position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);background:rgba(9,13,22,.75);padding:14px 20px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><button onclick="toggleTheme()" style="background:none;border:1px solid #38bdf8;color:inherit;border-radius:999px;padding:5px 14px;cursor:pointer">☀️ / 🌙</button></nav><div class="wrap" id="about">
 <p class="pill">Abu Dhabi, UAE</p><img src="https://github.com/zafar-r-khan.png" alt="Zafar Khan" style="width:130px;height:130px;border-radius:50%;border:3px solid #38bdf8;box-shadow:0 0 30px rgba(56,189,248,.5)"><h1>Zafar Khan</h1>
 <p class="sub">Senior Technical Engineer — <span id="typed"></span></p>
 <p style="max-width:760px;line-height:1.7;opacity:.92">Senior Technical Engineer with 12+ years of hands-on experience across UAE and India in end-to-end ATM, CDM, Cash Recycler, Kiosk & POS deployment, switch-end integration, and SLA-driven field operations — paired with full-stack enterprise software development.</p>
@@ -86,4 +90,5 @@ window.runTxn=function(){const st=document.getElementById('atmStatus');const ste
 steps.forEach((x,i)=>setTimeout(()=>{ej(x[0]);st.textContent=x[1];if(i===5&&window.dispense)dispense();},i*1100));};
 window.fault=function(){ej('ISO 8583 MTI 0200 → TIMEOUT — RC 91 HOST INOPERATIVE');ej('DISPENSER JAM ERROR — ENGINEER REQUIRED');document.getElementById('atmStatus').textContent='⚠ RC 91 — SWITCH TIMEOUT / JAM';};
 const _fix=window.fixMode;window.fixMode=function(){if(_fix)_fix();ej('EJ LOG VERIFIED → SWITCH ONLINE → 100% HEALTHY');};
-</script></body></html>
+</script><script>function toggleTheme(){document.body.classList.toggle('light');localStorage.setItem('theme',document.body.classList.contains('light')?'light':'dark');}
+if(localStorage.getItem('theme')==='light')document.body.classList.add('light');</script></body></html>
