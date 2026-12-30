@@ -12,27 +12,28 @@ a{color:#38bdf8;text-decoration:none}.btn{display:inline-block;background:#0284c
 .timeline{border-left:2px solid rgba(56,189,248,.5);padding-left:22px}.timeline div{margin:18px 0;position:relative}
 .timeline div:before{content:"";width:12px;height:12px;background:#38bdf8;border-radius:50%;position:absolute;left:-29px;top:5px;box-shadow:0 0 14px #38bdf8}
 .tag{font-size:12px;opacity:.8;border:1px solid #334155;padding:3px 8px;border-radius:999px;margin-right:5px}
-#particles{position:fixed;inset:0;z-index:-1}.wrap{position:relative}</style></head><body><div id="particles"></div><div class="wrap">
-<p class="pill">Abu Dhabi, UAE</p><h1>Zafar Khan</h1>
+#particles{position:fixed;inset:0;z-index:-1}.wrap{position:relative}</style></head><body><div id="particles"></div><nav style="position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);background:rgba(9,13,22,.75);padding:14px 20px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav><div class="wrap" id="about">
+<p class="pill">Abu Dhabi, UAE</p><img src="https://github.com/zafar-r-khan.png" alt="Zafar Khan" style="width:130px;height:130px;border-radius:50%;border:3px solid #38bdf8;box-shadow:0 0 30px rgba(56,189,248,.5)"><h1>Zafar Khan</h1>
 <p class="sub">Senior Technical Engineer — <span id="typed"></span></p>
 <p style="max-width:760px;line-height:1.7;opacity:.92">Senior Technical Engineer with 12+ years of hands-on experience across UAE and India in end-to-end ATM, CDM, Cash Recycler, Kiosk & POS deployment, switch-end integration, and SLA-driven field operations — paired with full-stack enterprise software development.</p>
-<div id="atm3d" style="height:420px;border-radius:16px;overflow:hidden;margin:18px 0;border:1px solid rgba(56,189,248,.35)"></div><p><button class="btn" onclick="dispense()">💵 Dispense Cash</button> <button class="btn" onclick="fixMode()">🔧 Engineer Fix Mode</button> <span id="atmStatus" class="pill">ATM ONLINE — AED DISPENSER</span></p>
-<p><a class="btn" href="https://github.com/zafar-r-khan">GitHub</a> <a class="btn" href="https://www.linkedin.com/in/zafar-r-khan-8912b18a/">LinkedIn</a> <a class="btn" href="https://sell4meweb.rf.gd">SELL4ME</a></p>
+<div id="atm3d" style="height:420px;border-radius:16px;overflow:hidden;margin:18px 0;border:1px solid rgba(56,189,248,.35)"></div><p><button class="btn" onclick="dispense()">💵 Dispense Cash</button> <button class="btn" onclick="fixMode()">🔧 Engineer Fix Mode</button> <span id="atmStatus" class="pill">ATM ONLINE — AED DISPENSER</span></p><p><button class="btn" onclick="runTxn()">▶ Run Full Transaction</button> <button class="btn" onclick="fault()">⚠ Simulate Switch / Jam Issue</button></p><pre id="ejlog" style="background:#020617;border:1px solid rgba(56,189,248,.35);border-radius:12px;padding:16px;height:170px;overflow:auto;color:#86efac;font-size:13px;text-align:left">EJ LOG READY — ATM ONLINE
+</pre>
+<p><a class="btn" href="https://github.com/zafar-r-khan">GitHub</a> <a class="btn" href="https://www.linkedin.com/in/zafar-r-khan-8912b18a/">LinkedIn</a> <a class="btn" href="https://sell4meweb.rf.gd">SELL4ME</a> <a class="btn" target="_blank" rel="noopener noreferrer" href="https://github.com/zafar-r-khan">Download CV</a> <a class="btn" href="#contact">Contact Me</a></p><p style="opacity:.7">↔ Drag the 3D ATM to rotate</p>
 <div class="grid">
 <div class="glass" data-aos="fade-up" data-tilt><div class="metric">12+</div>Years Experience</div>
 <div class="glass" data-aos="fade-up" data-tilt><div class="metric">100+</div>ATM Installations</div>
 <div class="glass" data-aos="fade-up" data-tilt><div class="metric">25%</div>Downtime Reduced</div>
 <div class="glass" data-aos="fade-up" data-tilt><div class="metric">FLM/SLM</div>Maintenance</div></div>
-<div class="glass" data-aos="fade-up" data-tilt><h2>Machine Expertise</h2><div class="grid">
+<div class="glass" data-aos="fade-up" data-tilt><h2 id="expertise">Machine Expertise</h2><div class="grid">
 <div><h3>🏧 ATM & Cash Dispensers</h3><p>NCR Atleos SelfServ 20/80<br>Diebold Nixdorf DN 100/200/400<br>Hyosung Series 5 & 8</p></div>
 <div><h3>♻️ Cash Recyclers & CDM/BNA</h3><p>Hitachi SR7500/SR9500<br>GRG Banking H68V/H22<br>Wincor Nixdorf CDM V4, ProCash</p></div>
 <div><h3>⚙️ Core Technical Operations</h3><p>Switch-end configuration · Host connectivity testing · EJ log diagnostics · BNA/recycler calibration · Site survey, relocation & go-live sign-off · SLA reporting</p></div>
 </div></div>
-<h2>Projects</h2><div class="grid">
+<div class="glass" data-aos="fade-up" data-tilt><h2>Software & Tools</h2><p><span class="pill">PHP</span><span class="pill">MySQL</span><span class="pill">JavaScript</span><span class="pill">Next.js</span><span class="pill">Node.js</span><span class="pill">Kotlin / Android</span><span class="pill">ZKTeco ADMS</span><span class="pill">ISO 8583</span></p></div><h2 id="projects">Projects</h2><div class="grid">
 <div class="glass" data-aos="fade-up" data-tilt><h3>HRMS Enterprise</h3><p>End-to-end UAE labour-law compliant HRMS: automated payroll, WPS export, biometric attendance, leave workflows, bilingual English/Arabic RTL interface.</p><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">PWA</span><br><a class="btn" href="https://github.com/zafar-r-khan/hrms-enterprise">View →</a></div>
 <div class="glass" data-aos="fade-up" data-tilt><h3>AGIT ATM App</h3><p>Android field-service ticketing for ATM/CDM/kiosk engineers: live SLA timers, fault logs, spare parts and site sign-offs.</p><span class="tag">Kotlin</span><span class="tag">Android</span><br><a class="btn" href="https://github.com/zafar-r-khan/-agit-atm-app">View →</a></div>
 <div class="glass" data-aos="fade-up" data-tilt><h3>E-commerce Website</h3><p>Full-stack storefront with Next.js, Tailwind CSS and Stripe checkout, responsive catalog and order management.</p><span class="tag">Next.js</span><span class="tag">Stripe</span><br><a class="btn" href="https://github.com/zafar-r-khan/ecommerce-website">View →</a></div></div>
-<div class="glass" data-aos="fade-up" data-tilt><h2>Career Timeline</h2><div class="timeline">
+<div class="glass" data-aos="fade-up" data-tilt><h2 id="experience">Career Timeline</h2><div class="timeline">
 <div><b>Mar 2014 – Present</b><br><b>Aspire Gulf, Abu Dhabi — Senior Technical Engineer</b><ul><li>Led 100+ ATM, CDM and BNA installations, relocations and preventive maintenance across UAE banks.</li><li>Reduced machine downtime by 25% through EJ log analysis and proactive FLM/SLM.</li><li>Switch-end configuration, host connectivity testing and strict SLA compliance.</li><li>Trained junior engineers and client banking teams.</li></ul></div>
 <div><b>Sep 2012 – Dec 2013</b><br><b>NCR Corporation, India — Senior Customer Support Engineer</b><ul><li>On-site hardware/software troubleshooting and FLM/SLM for high-traffic bank ATMs.</li><li>Incident escalation, dispenser/card-reader repairs and SLA documentation.</li></ul></div>
 <div><b>Nov 2011 – Sep 2012</b><br><b>DSM Infocom, India — Customer Support Engineer</b><ul><li>ATM peripherals, enterprise networking, Windows Server and remote desktop support.</li></ul></div></div>
@@ -73,4 +74,16 @@ rollers.forEach((r,i)=>r.rotation.x+=fix?.08:.01);
 if(disp){shutter.position.y+=((1.35)-shutter.position.y)*.08;notes.forEach((n,i)=>{n.position.z+=.025;n.position.y=.95+Math.sin(t*.004+i)*.04;if(n.position.z>2.4){n.visible=false;if(i===5){disp=0;shutter.position.y=.95}}});}
 ren.render(scene,cam);})(0);})();
 </script>
-</body></html>
+<script>
+function ej(m){const e=document.getElementById('ejlog');e.textContent+=new Date().toLocaleTimeString()+'  '+m+'\n';e.scrollTop=e.scrollHeight;}
+window.runTxn=function(){const st=document.getElementById('atmStatus');const steps=[
+['CARD INSERTED — CHIP READ OK','Insert your card'],
+['PIN ENTRY **** — PIN VERIFIED','Enter PIN ****'],
+['AMOUNT SELECTED: AED 500','SELECT AMOUNT: AED 500'],
+['ISO 8583 MTI 0200 → SWITCH → BANK HOST','Sending to switch…'],
+['ISO 8583 MTI 0210 APPROVED — RC 00','APPROVED RC 00'],
+['CASH DISPENSED AED 500 · RECEIPT PRINTED · CARD EJECTED','Please take cash, receipt & card']];
+steps.forEach((x,i)=>setTimeout(()=>{ej(x[0]);st.textContent=x[1];if(i===5&&window.dispense)dispense();},i*1100));};
+window.fault=function(){ej('ISO 8583 MTI 0200 → TIMEOUT — RC 91 HOST INOPERATIVE');ej('DISPENSER JAM ERROR — ENGINEER REQUIRED');document.getElementById('atmStatus').textContent='⚠ RC 91 — SWITCH TIMEOUT / JAM';};
+const _fix=window.fixMode;window.fixMode=function(){if(_fix)_fix();ej('EJ LOG VERIFIED → SWITCH ONLINE → 100% HEALTHY');};
+</script></body></html>
