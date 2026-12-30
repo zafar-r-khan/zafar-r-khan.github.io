@@ -12,25 +12,35 @@ a{color:#38bdf8;text-decoration:none}.btn{display:inline-block;background:#0284c
 .timeline{border-left:2px solid rgba(56,189,248,.5);padding-left:22px}.timeline div{margin:18px 0;position:relative}
 .timeline div:before{content:"";width:12px;height:12px;background:#38bdf8;border-radius:50%;position:absolute;left:-29px;top:5px;box-shadow:0 0 14px #38bdf8}
 .tag{font-size:12px;opacity:.8;border:1px solid #334155;padding:3px 8px;border-radius:999px;margin-right:5px}
-</style></head><body><div class="wrap">
+#particles{position:fixed;inset:0;z-index:-1}.wrap{position:relative}</style></head><body><div id="particles"></div><div class="wrap">
 <p class="pill">Abu Dhabi, UAE</p><h1>Zafar Khan</h1>
-<p class="sub">Senior Technical Engineer — ATM / CDM / Kiosk / IT</p>
+<p class="sub">Senior Technical Engineer — <span id="typed"></span></p>
 <p><a class="btn" href="https://github.com/zafar-r-khan">GitHub</a> <a class="btn" href="https://www.linkedin.com/in/zafar-r-khan-8912b18a/">LinkedIn</a> <a class="btn" href="https://sell4meweb.rf.gd">SELL4ME</a></p>
 <div class="grid">
-<div class="glass"><div class="metric">12+</div>Years Experience</div>
-<div class="glass"><div class="metric">100+</div>ATM Installations</div>
-<div class="glass"><div class="metric">25%</div>Downtime Reduced</div>
-<div class="glass"><div class="metric">FLM/SLM</div>Maintenance</div></div>
-<div class="glass"><h2>Machine Expertise</h2>
+<div class="glass" data-aos="fade-up" data-tilt><div class="metric">12+</div>Years Experience</div>
+<div class="glass" data-aos="fade-up" data-tilt><div class="metric">100+</div>ATM Installations</div>
+<div class="glass" data-aos="fade-up" data-tilt><div class="metric">25%</div>Downtime Reduced</div>
+<div class="glass" data-aos="fade-up" data-tilt><div class="metric">FLM/SLM</div>Maintenance</div></div>
+<div class="glass" data-aos="fade-up" data-tilt><h2>Machine Expertise</h2>
 <p><span class="pill">NCR Atleos SelfServ</span><span class="pill">Diebold Nixdorf DN</span><span class="pill">Wincor CDM V4</span><span class="pill">Hyosung</span><span class="pill">Hitachi SR</span><span class="pill">GRG H68V/H22</span></p>
 <p>ATM switch-end configuration · Host connectivity · EJ log review · Cash recycler & CDM/BNA calibration · Kiosk deployment · POS systems · SLA reporting</p></div>
 <h2>Projects</h2><div class="grid">
-<div class="glass"><h3>HRMS Enterprise</h3><p>UAE HRMS — payroll, WPS, attendance, leave, recruitment, English/Arabic RTL.</p><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">PWA</span><br><a class="btn" href="https://github.com/zafar-r-khan/hrms-enterprise">View →</a></div>
-<div class="glass"><h3>AGIT ATM App</h3><p>ATM ticketing app for field engineers — ATM/CDM/POS/kiosk support and SLA tracking.</p><span class="tag">Kotlin</span><span class="tag">Android</span><br><a class="btn" href="https://github.com/zafar-r-khan/-agit-atm-app">View →</a></div>
-<div class="glass"><h3>E-commerce Website</h3><p>Modern e-commerce with Next.js, Tailwind CSS and Stripe.</p><span class="tag">Next.js</span><span class="tag">Stripe</span><br><a class="btn" href="https://github.com/zafar-r-khan/ecommerce-website">View →</a></div></div>
-<div class="glass"><h2>Career Timeline</h2><div class="timeline">
+<div class="glass" data-aos="fade-up" data-tilt><h3>HRMS Enterprise</h3><p>UAE HRMS — payroll, WPS, attendance, leave, recruitment, English/Arabic RTL.</p><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">PWA</span><br><a class="btn" href="https://github.com/zafar-r-khan/hrms-enterprise">View →</a></div>
+<div class="glass" data-aos="fade-up" data-tilt><h3>AGIT ATM App</h3><p>ATM ticketing app for field engineers — ATM/CDM/POS/kiosk support and SLA tracking.</p><span class="tag">Kotlin</span><span class="tag">Android</span><br><a class="btn" href="https://github.com/zafar-r-khan/-agit-atm-app">View →</a></div>
+<div class="glass" data-aos="fade-up" data-tilt><h3>E-commerce Website</h3><p>Modern e-commerce with Next.js, Tailwind CSS and Stripe.</p><span class="tag">Next.js</span><span class="tag">Stripe</span><br><a class="btn" href="https://github.com/zafar-r-khan/ecommerce-website">View →</a></div></div>
+<div class="glass" data-aos="fade-up" data-tilt><h2>Career Timeline</h2><div class="timeline">
 <div><b>2014 – Present</b><br>Aspire Gulf, Abu Dhabi — Senior Technical Engineer</div>
 <div><b>2012 – 2013</b><br>NCR India — Senior Customer Support Engineer</div>
 <div><b>2011 – 2012</b><br>DSM Infocom — Customer Support Engineer</div></div>
 <p>ADCHPN · ADCA · English / Hindi / Urdu</p></div>
-</div></body></html>
+</div><link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+particlesJS('particles',{particles:{number:{value:70},color:{value:'#38bdf8'},line_linked:{enable:true,color:'#38bdf8',opacity:.25},move:{speed:1.2},size:{value:2.5}}});
+new Typed('#typed',{strings:['ATM / CDM / Kiosk','NCR · Diebold · Wincor','HRMS & Automation','Abu Dhabi, UAE'],typeSpeed:55,backSpeed:30,loop:true});
+VanillaTilt.init(document.querySelectorAll('[data-tilt]'),{max:7,glare:true,'max-glare':.18});
+AOS.init({duration:700,once:true});
+</script></body></html>
